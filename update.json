@@ -1,16 +1,19 @@
 {
   "product": "Cyber Quiz Beheer",
-  "version": "8.6.0",
-  "build": "860-20261130",
+  "version": "8.7.0",
+  "build": "870-20261130",
   "channel": "stable",
-  "tag": "v8.6.0",
+  "tag": "v8.7.0",
   "published": "2026-11-30",
-  "notes": {},
-  "installer": {
-    "filename": "CyberQuizBeheer_v8.6.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.6.0/CyberQuizBeheer_v8.6.0_Setup.exe",
-    "sha256": "595195cf4efdf0b9c68f4b05b126db400ea91bee5bfe6c01bcc29f9a769df4a7"
+  "notes": {
+    "nl": "Meertalige cursussen: per cursus talen toevoegen (＋ Taal), lessen, labs, staptitels en vragen per taal bewerken met de brontekst ernaast. Cursisten kiezen de taal op de website. Inhoud staat per taal in een eigen document. Nieuwe Firestore-regels: publiceer ze na het bijwerken.",
+    "en": "Multilingual courses: add languages per course (+ Language), edit lessons, labs, step titles and questions per language with the source text alongside. Participants choose the language on the website. Content is stored per language in its own document. New Firestore rules: publish them after updating."
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.6.0/CyberQuizBeheer_v8.6.0_Setup.exe",
-  "sha256": "595195cf4efdf0b9c68f4b05b126db400ea91bee5bfe6c01bcc29f9a769df4a7"
+  "installer": {
+    "filename": "CyberQuizBeheer_v8.7.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.7.0/CyberQuizBeheer_v8.7.0_Setup.exe",
+    "sha256": "7daf995f152840065c921827a018d2bb9fbee16936844b81d29ce7dafbe1852b"
+  },
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.7.0/CyberQuizBeheer_v8.7.0_Setup.exe",
+  "sha256": "7daf995f152840065c921827a018d2bb9fbee16936844b81d29ce7dafbe1852b"
 }
