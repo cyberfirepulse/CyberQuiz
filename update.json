@@ -1,19 +1,16 @@
 {
   "product": "Cyber Quiz Beheer",
-  "version": "8.5.1",
-  "build": "851-20261126",
+  "version": "8.6.0",
+  "build": "860-20261130",
   "channel": "stable",
-  "tag": "v8.5.1",
-  "published": "2026-11-26",
-  "notes": {
-    "nl": "Leerroute voor de docent: presentatie-PDF per cursus, 'voorbereiding' op een stap, en een tijdvak per stap dat ook in de database-regels wordt afgedwongen. Praktijklabs kunnen nu algemeen worden geëxporteerd en geïmporteerd.",
-    "en": "Learning route for the instructor: presentation PDF per course, a 'preparation' marker on a step, and a time window per step enforced in the database rules. Practice labs can now be exported and imported generically."
-  },
+  "tag": "v8.6.0",
+  "published": "2026-11-30",
+  "notes": {},
   "installer": {
-    "filename": "CyberQuizBeheer_v8.5.1_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.5.1/CyberQuizBeheer_v8.5.1_Setup.exe",
-    "sha256": "7732a42ba8dc4c3d7133b8d3f3b12773a81b100e20e66c8d34c90fbb306bf3ab"
+    "filename": "CyberQuizBeheer_v8.6.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.6.0/CyberQuizBeheer_v8.6.0_Setup.exe",
+    "sha256": "595195cf4efdf0b9c68f4b05b126db400ea91bee5bfe6c01bcc29f9a769df4a7"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.5.1/CyberQuizBeheer_v8.5.1_Setup.exe",
-  "sha256": "7732a42ba8dc4c3d7133b8d3f3b12773a81b100e20e66c8d34c90fbb306bf3ab"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.6.0/CyberQuizBeheer_v8.6.0_Setup.exe",
+  "sha256": "595195cf4efdf0b9c68f4b05b126db400ea91bee5bfe6c01bcc29f9a769df4a7"
 }
