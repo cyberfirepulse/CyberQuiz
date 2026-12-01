@@ -1,19 +1,19 @@
 {
   "product": "Cyber Quiz Beheer",
-  "version": "8.7.0",
-  "build": "870-20261130",
+  "version": "8.8.0",
+  "build": "880-20261201",
   "channel": "stable",
-  "tag": "v8.7.0",
-  "published": "2026-11-30",
+  "tag": "v8.8.0",
+  "published": "2026-12-01",
   "notes": {
-    "nl": "Meertalige cursussen: per cursus talen toevoegen (＋ Taal), lessen, labs, staptitels en vragen per taal bewerken met de brontekst ernaast. Cursisten kiezen de taal op de website. Inhoud staat per taal in een eigen document. Nieuwe Firestore-regels: publiceer ze na het bijwerken.",
-    "en": "Multilingual courses: add languages per course (+ Language), edit lessons, labs, step titles and questions per language with the source text alongside. Participants choose the language on the website. Content is stored per language in its own document. New Firestore rules: publish them after updating."
+    "nl": "Rijkere lesstof: nieuwe lesblokken (kerncijfers, kaarten, kaders, tabel, uitklapblok, stappen met afbeelding, schema) en een kopbalk per les. Interactieve HTML-simulaties: laden via Code-oefeningen of importeren via .cqpack, afgeschermd uitgevoerd, zonder nieuwe website-build. Nieuwe Firestore-regels en website publiceren na het bijwerken.",
+    "en": "Richer lessons: new lesson blocks (key figures, cards, callouts, table, expandable block, steps with image, diagram) and a header bar per lesson. Interactive HTML simulations: load via Code exercises or import via .cqpack, run isolated, no new website build needed. Publish the new Firestore rules and the website after updating."
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v8.7.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.7.0/CyberQuizBeheer_v8.7.0_Setup.exe",
-    "sha256": "7daf995f152840065c921827a018d2bb9fbee16936844b81d29ce7dafbe1852b"
+    "filename": "CyberQuizBeheer_v8.8.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.8.0/CyberQuizBeheer_v8.8.0_Setup.exe",
+    "sha256": "d54691988059bd447cd65c95aeb7d3bee15796c80787a2a63a88b13aa19db95a"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.7.0/CyberQuizBeheer_v8.7.0_Setup.exe",
-  "sha256": "7daf995f152840065c921827a018d2bb9fbee16936844b81d29ce7dafbe1852b"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.8.0/CyberQuizBeheer_v8.8.0_Setup.exe",
+  "sha256": "d54691988059bd447cd65c95aeb7d3bee15796c80787a2a63a88b13aa19db95a"
 }
