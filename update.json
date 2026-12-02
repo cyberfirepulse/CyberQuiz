@@ -1,19 +1,19 @@
 {
   "product": "Cyber Quiz Beheer",
-  "version": "8.8.0",
-  "build": "880-20261201",
+  "version": "8.9.0",
+  "build": "890-20261202",
   "channel": "stable",
-  "tag": "v8.8.0",
-  "published": "2026-12-01",
+  "tag": "v8.9.0",
+  "published": "2026-12-02",
   "notes": {
-    "nl": "Rijkere lesstof: nieuwe lesblokken (kerncijfers, kaarten, kaders, tabel, uitklapblok, stappen met afbeelding, schema) en een kopbalk per les. Interactieve HTML-simulaties: laden via Code-oefeningen of importeren via .cqpack, afgeschermd uitgevoerd, zonder nieuwe website-build. Nieuwe Firestore-regels en website publiceren na het bijwerken.",
-    "en": "Richer lessons: new lesson blocks (key figures, cards, callouts, table, expandable block, steps with image, diagram) and a header bar per lesson. Interactive HTML simulations: load via Code exercises or import via .cqpack, run isolated, no new website build needed. Publish the new Firestore rules and the website after updating."
+    "nl": "Nieuwe tab Website: de website publiceren naar Firebase Hosting, een eigen webserver (SFTP/FTP/FTPS) of een map, met controle; eigen lesmateriaal en labs komen uit een instelbare map. Omgeving van de academy (omgeving.json): database, website, naam en merk staan niet meer vast in de code. Inloggen met e-mail vraagt het adres van de academy. Kolommen in alle tabellen zijn te verslepen en worden onthouden; het venster kan veel kleiner.",
+    "en": "New Website tab: publish the website to Firebase Hosting, your own web server (SFTP/FTP/FTPS) or a folder, with a check; your own lesson material and labs come from a configurable folder. Academy environment (omgeving.json): database, website, name and brand are no longer fixed in the code. E-mail sign-in asks for the academy address. Columns in all tables can be resized and are remembered; the window can be much smaller."
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v8.8.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.8.0/CyberQuizBeheer_v8.8.0_Setup.exe",
-    "sha256": "d54691988059bd447cd65c95aeb7d3bee15796c80787a2a63a88b13aa19db95a"
+    "filename": "CyberQuizBeheer_v8.9.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.9.0/CyberQuizBeheer_v8.9.0_Setup.exe",
+    "sha256": "e811971d9b14834d0a5efa110fc0ce912fc5d4a893af0106bd9dc5b3678bba26"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.8.0/CyberQuizBeheer_v8.8.0_Setup.exe",
-  "sha256": "d54691988059bd447cd65c95aeb7d3bee15796c80787a2a63a88b13aa19db95a"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.9.0/CyberQuizBeheer_v8.9.0_Setup.exe",
+  "sha256": "e811971d9b14834d0a5efa110fc0ce912fc5d4a893af0106bd9dc5b3678bba26"
 }
