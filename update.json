@@ -1,19 +1,19 @@
 {
   "product": "Cyber Quiz Beheer",
-  "version": "8.9.0",
-  "build": "890-20261202",
+  "version": "9.0.0",
+  "build": "900-20261202",
   "channel": "stable",
-  "tag": "v8.9.0",
+  "tag": "v9.0.0",
   "published": "2026-12-02",
   "notes": {
-    "nl": "Nieuwe tab Website: de website publiceren naar Firebase Hosting, een eigen webserver (SFTP/FTP/FTPS) of een map, met controle; eigen lesmateriaal en labs komen uit een instelbare map. Omgeving van de academy (omgeving.json): database, website, naam en merk staan niet meer vast in de code. Inloggen met e-mail vraagt het adres van de academy. Kolommen in alle tabellen zijn te verslepen en worden onthouden; het venster kan veel kleiner.",
-    "en": "New Website tab: publish the website to Firebase Hosting, your own web server (SFTP/FTP/FTPS) or a folder, with a check; your own lesson material and labs come from a configurable folder. Academy environment (omgeving.json): database, website, name and brand are no longer fixed in the code. E-mail sign-in asks for the academy address. Columns in all tables can be resized and are remembered; the window can be much smaller."
+    "nl": "Instructeurs gericht inzetten: een instructeur beheert zijn eigen groepen en trainingen; trainingen van anderen kan hij alleen bekijken en aan zijn eigen groepen koppelen. De beheerder wijst instructeurs aan voor groepen, lesmodules, code-oefeningen en cursussen (knop Instructeurs aanwijzen). Nieuwe database-regels (publiceren via Database). Hostingsite mag nu ook als volledig adres worden ingevuld; de verbindingsstatus wordt niet meer afgekapt.",
+    "en": "Targeted instructor roles: an instructor manages his own groups and trainings; trainings of others can only be viewed and linked to his own groups. The administrator assigns instructors to groups, lesson modules, code exercises and courses (button Assign instructors). New database rules (publish via Database). The hosting site may now be entered as a full address; the connection status is no longer cut off."
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v8.9.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.9.0/CyberQuizBeheer_v8.9.0_Setup.exe",
-    "sha256": "e811971d9b14834d0a5efa110fc0ce912fc5d4a893af0106bd9dc5b3678bba26"
+    "filename": "CyberQuizBeheer_v9.0.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.0.0/CyberQuizBeheer_v9.0.0_Setup.exe",
+    "sha256": "656b276d267241a66ca652057c200549a46489acbe0b70f536ea99f208b550b8"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v8.9.0/CyberQuizBeheer_v8.9.0_Setup.exe",
-  "sha256": "e811971d9b14834d0a5efa110fc0ce912fc5d4a893af0106bd9dc5b3678bba26"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.0.0/CyberQuizBeheer_v9.0.0_Setup.exe",
+  "sha256": "656b276d267241a66ca652057c200549a46489acbe0b70f536ea99f208b550b8"
 }
