@@ -1,19 +1,19 @@
 {
   "product": "Cyber Quiz Beheer",
-  "version": "9.1.0",
-  "build": "910-20261203",
+  "version": "9.1.1",
+  "build": "911-20261203",
   "channel": "stable",
-  "tag": "v9.1.0",
+  "tag": "v9.1.1",
   "published": "2026-12-03",
   "notes": {
-    "nl": "Cursistenbeheer (deelnemers, velden, structuur, import/export Excel/CSV), CPCF-competentieprofielen met assessmentrapporten (automatisch uit de Academy of via JSON/Excel) en instelbare beoordeling, managementrapportages (PDF/Excel), statistiek (installaties en downloads), inrichtwizard voor een nieuwe database, eigen SQL-database via het koppelstuk, exporteren als pakket met cursussen en lesmateriaal, instructeurs zien hun eigen cursisten, studentnummer bij meedoen, merk en contact in de installer instelbaar.",
-    "en": "Student management (participants, fields, structure, Excel/CSV import/export), CPCF competency profiles with assessment reports (automatically from the Academy or via JSON/Excel) and configurable scoring, management reports (PDF/Excel), statistics (installs and downloads), setup wizard for a new database, own SQL database via the connector, export as package with courses and lesson material, instructors see their own students, student number when joining, configurable brand and contact in the installer."
+    "nl": "Herstelversie: Cursisten-tab opent weer zonder foutmelding (KeyError 'id'); Instructeurs aanwijzen werkt weer bij groepen, lesmodules, code-oefeningen en cursussen; een beheerder kan zijn eigen account niet meer per ongeluk uitzetten of verwijderen; na wisselen van account blijven geen cursisten of rapporten van de vorige gebruiker staan; synchroniseren via het koppelstuk werkt volledig; duidelijke melding bij wachtwoord-reset met een eigen database.",
+    "en": "Fix release: Students tab opens without error (KeyError 'id'); assigning instructors works again for groups, lesson modules, code exercises and courses; an administrator can no longer accidentally disable or delete their own account; after switching accounts no students or reports of the previous user remain visible; synchronising via the connector works fully; clear message for password reset with an own database."
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v9.1.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.1.0/CyberQuizBeheer_v9.1.0_Setup.exe",
-    "sha256": "0c72f58ed909bc0233a2a3467e48531684f6898614a448a873bc46c9264b43db"
+    "filename": "CyberQuizBeheer_v9.1.1_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.1.1/CyberQuizBeheer_v9.1.1_Setup.exe",
+    "sha256": "533ae2f654872367de9004d71875a3ae9d813b49f8e3569335e8f88a9193c34b"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.1.0/CyberQuizBeheer_v9.1.0_Setup.exe",
-  "sha256": "0c72f58ed909bc0233a2a3467e48531684f6898614a448a873bc46c9264b43db"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.1.1/CyberQuizBeheer_v9.1.1_Setup.exe",
+  "sha256": "533ae2f654872367de9004d71875a3ae9d813b49f8e3569335e8f88a9193c34b"
 }
