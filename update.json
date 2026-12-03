@@ -1,19 +1,19 @@
 {
   "product": "Cyber Quiz Beheer",
-  "version": "9.0.0",
-  "build": "900-20261202",
+  "version": "9.1.0",
+  "build": "910-20261203",
   "channel": "stable",
-  "tag": "v9.0.0",
-  "published": "2026-12-02",
+  "tag": "v9.1.0",
+  "published": "2026-12-03",
   "notes": {
-    "nl": "Instructeurs gericht inzetten: een instructeur beheert zijn eigen groepen en trainingen; trainingen van anderen kan hij alleen bekijken en aan zijn eigen groepen koppelen. De beheerder wijst instructeurs aan voor groepen, lesmodules, code-oefeningen en cursussen (knop Instructeurs aanwijzen). Nieuwe database-regels (publiceren via Database). Hostingsite mag nu ook als volledig adres worden ingevuld; de verbindingsstatus wordt niet meer afgekapt.",
-    "en": "Targeted instructor roles: an instructor manages his own groups and trainings; trainings of others can only be viewed and linked to his own groups. The administrator assigns instructors to groups, lesson modules, code exercises and courses (button Assign instructors). New database rules (publish via Database). The hosting site may now be entered as a full address; the connection status is no longer cut off."
+    "nl": "Cursistenbeheer (deelnemers, velden, structuur, import/export Excel/CSV), CPCF-competentieprofielen met assessmentrapporten (automatisch uit de Academy of via JSON/Excel) en instelbare beoordeling, managementrapportages (PDF/Excel), statistiek (installaties en downloads), inrichtwizard voor een nieuwe database, eigen SQL-database via het koppelstuk, exporteren als pakket met cursussen en lesmateriaal, instructeurs zien hun eigen cursisten, studentnummer bij meedoen, merk en contact in de installer instelbaar.",
+    "en": "Student management (participants, fields, structure, Excel/CSV import/export), CPCF competency profiles with assessment reports (automatically from the Academy or via JSON/Excel) and configurable scoring, management reports (PDF/Excel), statistics (installs and downloads), setup wizard for a new database, own SQL database via the connector, export as package with courses and lesson material, instructors see their own students, student number when joining, configurable brand and contact in the installer."
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v9.0.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.0.0/CyberQuizBeheer_v9.0.0_Setup.exe",
-    "sha256": "656b276d267241a66ca652057c200549a46489acbe0b70f536ea99f208b550b8"
+    "filename": "CyberQuizBeheer_v9.1.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.1.0/CyberQuizBeheer_v9.1.0_Setup.exe",
+    "sha256": "0c72f58ed909bc0233a2a3467e48531684f6898614a448a873bc46c9264b43db"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.0.0/CyberQuizBeheer_v9.0.0_Setup.exe",
-  "sha256": "656b276d267241a66ca652057c200549a46489acbe0b70f536ea99f208b550b8"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.1.0/CyberQuizBeheer_v9.1.0_Setup.exe",
+  "sha256": "0c72f58ed909bc0233a2a3467e48531684f6898614a448a873bc46c9264b43db"
 }
