@@ -1,19 +1,19 @@
 {
   "product": "Cyber Quiz Beheer",
-  "version": "9.2.0",
-  "build": "920-20261204",
+  "version": "9.3.0",
+  "build": "930-20261204",
   "channel": "stable",
-  "tag": "v9.2.0",
+  "tag": "v9.3.0",
   "published": "2026-12-04",
   "notes": {
-    "nl": "Nieuw: CyberFirePulse-challenges met punten en ranglijst (CyberFame) op de website. Opgelost: in Safari (iPhone/iPad) valt bij vergrote slides de rechterkant niet meer weg.",
-    "en": "New: CyberFirePulse challenges with points and leaderboard (CyberFame) on the website. Fixed: in Safari (iPhone/iPad) zoomed slides no longer cut off the right side."
+    "nl": "Nieuw: complete challenge-omgeving (CyberFirePulse) met overzicht, challengebibliotheek, ranglijsten (klas, school, Wall of CyberFame), badges, niveaus, seizoenen en reeksen. Per groep: binnen de Academy of als los challenge-portaal. Alles instelbaar in de nieuwe tab Challenges, zonder nieuwe versie.",
+    "en": "New: complete challenge environment (CyberFirePulse) with overview, challenge library, leaderboards (class, school, Wall of CyberFame), badges, levels, seasons and streaks. Per group: inside the Academy or as a separate challenge portal. Everything is configured in the new Challenges tab, without a new version."
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v9.2.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.2.0/CyberQuizBeheer_v9.2.0_Setup.exe",
-    "sha256": "d973ddae241b924094bf97641c1d65da32cf6bfea9c3323950ad6ed3cdef06dc"
+    "filename": "CyberQuizBeheer_v9.3.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.3.0/CyberQuizBeheer_v9.3.0_Setup.exe",
+    "sha256": "e5bc455a35c4e10f8e440f3925d1bc0da54ec9d8a8ef287722986b9bef5044a6"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.2.0/CyberQuizBeheer_v9.2.0_Setup.exe",
-  "sha256": "d973ddae241b924094bf97641c1d65da32cf6bfea9c3323950ad6ed3cdef06dc"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.3.0/CyberQuizBeheer_v9.3.0_Setup.exe",
+  "sha256": "e5bc455a35c4e10f8e440f3925d1bc0da54ec9d8a8ef287722986b9bef5044a6"
 }
