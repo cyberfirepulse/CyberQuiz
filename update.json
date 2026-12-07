@@ -1,19 +1,19 @@
 {
   "product": "Cyber Quiz Beheer",
-  "version": "9.4.0",
-  "build": "940-20261207",
+  "version": "9.5.0",
+  "build": "950-20261207",
   "channel": "stable",
-  "tag": "v9.4.0",
+  "tag": "v9.5.0",
   "published": "2026-12-07",
   "notes": {
-    "nl": "Nieuw: quiz als challenge, inleiding en tips, ingedeelde challengebibliotheek, toppers per week/maand/domein, kerstthema, resultatenoverzicht met soort deelnemers, koppelen bij importeren en challenges op het dashboard. Opgelost: groepsinstelling die terugsprong, verdwijnend domein, portaaltaal en accountknop.",
-    "en": "New: quiz as a challenge, introduction and tips, categorised challenge library, top players per week/month/domain, Christmas theme, results overview by audience, link to a group on import and challenges on the dashboard. Fixed: group setting jumping back, disappearing domain, portal language and account button."
+    "nl": "De uitleg staat vanzelf bij elke challenge (per domein of challenge uit te zetten). 'Les' heet nu 'Uitleg'. Na installatie worden de challenge-groepen zelf bijgewerkt.",
+    "en": "The guide now comes with every challenge (can be switched off per domain or challenge). Steps are called 'Guide'. Challenge groups are updated automatically after installing."
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v9.4.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.4.0/CyberQuizBeheer_v9.4.0_Setup.exe",
-    "sha256": "1c28b7d7e6d708642af2bb4a667adb6f3873972f4178db25c42eb9e0bf9d014f"
+    "filename": "CyberQuizBeheer_v9.5.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.5.0/CyberQuizBeheer_v9.5.0_Setup.exe",
+    "sha256": "199eef03eda8ec61dd4a6b886a7851622ee0f438649ea3b01b5c3c648b77b85d"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.4.0/CyberQuizBeheer_v9.4.0_Setup.exe",
-  "sha256": "1c28b7d7e6d708642af2bb4a667adb6f3873972f4178db25c42eb9e0bf9d014f"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.5.0/CyberQuizBeheer_v9.5.0_Setup.exe",
+  "sha256": "199eef03eda8ec61dd4a6b886a7851622ee0f438649ea3b01b5c3c648b77b85d"
 }
