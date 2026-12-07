@@ -1,19 +1,19 @@
 {
   "product": "Cyber Quiz Beheer",
-  "version": "9.3.0",
-  "build": "930-20261204",
+  "version": "9.4.0",
+  "build": "940-20261207",
   "channel": "stable",
-  "tag": "v9.3.0",
-  "published": "2026-12-04",
+  "tag": "v9.4.0",
+  "published": "2026-12-07",
   "notes": {
-    "nl": "Nieuw: complete challenge-omgeving (CyberFirePulse) met overzicht, challengebibliotheek, ranglijsten (klas, school, Wall of CyberFame), badges, niveaus, seizoenen en reeksen. Per groep: binnen de Academy of als los challenge-portaal. Alles instelbaar in de nieuwe tab Challenges, zonder nieuwe versie.",
-    "en": "New: complete challenge environment (CyberFirePulse) with overview, challenge library, leaderboards (class, school, Wall of CyberFame), badges, levels, seasons and streaks. Per group: inside the Academy or as a separate challenge portal. Everything is configured in the new Challenges tab, without a new version."
+    "nl": "Nieuw: quiz als challenge, inleiding en tips, ingedeelde challengebibliotheek, toppers per week/maand/domein, kerstthema, resultatenoverzicht met soort deelnemers, koppelen bij importeren en challenges op het dashboard. Opgelost: groepsinstelling die terugsprong, verdwijnend domein, portaaltaal en accountknop.",
+    "en": "New: quiz as a challenge, introduction and tips, categorised challenge library, top players per week/month/domain, Christmas theme, results overview by audience, link to a group on import and challenges on the dashboard. Fixed: group setting jumping back, disappearing domain, portal language and account button."
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v9.3.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.3.0/CyberQuizBeheer_v9.3.0_Setup.exe",
-    "sha256": "e5bc455a35c4e10f8e440f3925d1bc0da54ec9d8a8ef287722986b9bef5044a6"
+    "filename": "CyberQuizBeheer_v9.4.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.4.0/CyberQuizBeheer_v9.4.0_Setup.exe",
+    "sha256": "1c28b7d7e6d708642af2bb4a667adb6f3873972f4178db25c42eb9e0bf9d014f"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.3.0/CyberQuizBeheer_v9.3.0_Setup.exe",
-  "sha256": "e5bc455a35c4e10f8e440f3925d1bc0da54ec9d8a8ef287722986b9bef5044a6"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.4.0/CyberQuizBeheer_v9.4.0_Setup.exe",
+  "sha256": "1c28b7d7e6d708642af2bb4a667adb6f3873972f4178db25c42eb9e0bf9d014f"
 }
