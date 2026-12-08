@@ -1,19 +1,19 @@
 {
   "product": "Cyber Quiz Beheer",
-  "version": "9.5.0",
+  "version": "9.5.1",
   "build": "950-20261207",
   "channel": "stable",
-  "tag": "v9.5.0",
-  "published": "2026-12-07",
+  "tag": "v9.5.1",
+  "published": "2026-12-08",
   "notes": {
-    "nl": "De uitleg staat vanzelf bij elke challenge (per domein of challenge uit te zetten). 'Les' heet nu 'Uitleg'. Na installatie worden de challenge-groepen zelf bijgewerkt.",
-    "en": "The guide now comes with every challenge (can be switched off per domain or challenge). Steps are called 'Guide'. Challenge groups are updated automatically after installing."
+    "nl": "Minder databasegebruik bij challenges, voortgang blijft bewaard en de challenge past op Android-schermen",
+    "en": "Less database usage in challenges, progress is kept and the challenge fits Android screens"
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v9.5.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.5.0/CyberQuizBeheer_v9.5.0_Setup.exe",
-    "sha256": "199eef03eda8ec61dd4a6b886a7851622ee0f438649ea3b01b5c3c648b77b85d"
+    "filename": "CyberQuizBeheer_v9.5.1_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.5.1/CyberQuizBeheer_v9.5.1_Setup.exe",
+    "sha256": "ae126af2e3261ce349745cf2cb1c2d40ffc7025d5b381421a1bd8ca416a4be97"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.5.0/CyberQuizBeheer_v9.5.0_Setup.exe",
-  "sha256": "199eef03eda8ec61dd4a6b886a7851622ee0f438649ea3b01b5c3c648b77b85d"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.5.1/CyberQuizBeheer_v9.5.1_Setup.exe",
+  "sha256": "ae126af2e3261ce349745cf2cb1c2d40ffc7025d5b381421a1bd8ca416a4be97"
 }
