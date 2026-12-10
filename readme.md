@@ -1,4 +1,4 @@
-# Cyber Quiz Beheer
+# AMH – Academy Management Hub
 
 <p align="center">
   <a href="https://github.com/cyberfirepulse/CyberQuiz/releases/latest">
@@ -17,7 +17,7 @@
 
 ## English
 
-Management tool for the Cyber Quiz app by **CyberFirePulse**: questions, quizzes, groups with a group code, sessions, scores, classroom discussion, branding and quiz packs.
+**AMH Beheer** is the management tool of the Academy Management Hub by **CyberFirePulse**, for any organisation that trains and assesses: courses, trainings, assessments and challenges, learning outcomes, quizzes, groups with a group code, results, certificates, your own branding and your own terms.
 
 ### Download and install
 
@@ -37,7 +37,7 @@ On start-up the tool checks `update.json` in this repository. An update is only 
 
 ## Nederlands
 
-Beheertool voor de Cyber Quiz-app van **CyberFirePulse**: vragen, quizzen, groepen met een groepscode, afnames, scores, klassikaal bespreken, huisstijlen en quizpakketten.
+**AMH Beheer** is de beheertool van de Academy Management Hub van **CyberFirePulse**, voor elke organisatie die opleidt en toetst: cursussen, trainingen, assessments en challenges, leeropbrengsten, quizzen, groepen met een groepscode, resultaten, certificaten, eigen huisstijl en eigen begrippen.
 
 ### Downloaden en installeren
 
@@ -46,7 +46,7 @@ Beheertool voor de Cyber Quiz-app van **CyberFirePulse**: vragen, quizzen, groep
 3. Start het bestand en volg de stappen. Voorgestelde map: `C:\CyberQuiz`.
 
 - Windows 10 of 11 (64-bit), internetverbinding
-- Gebruik met een licentie (CQ-sleutel) of een account van je beheerder
+- Gebruik met een licentie (CQ-sleutel) of een account van de organisatie
 - Instellingen en licentie staan in de installatiemap
 
 ### Updates
