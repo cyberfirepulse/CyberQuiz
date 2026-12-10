@@ -1,19 +1,19 @@
 {
   "product": "AMH Beheer",
-  "version": "9.7.0",
-  "build": "970-20261210",
+  "version": "9.8.0",
+  "build": "980-20261210",
   "channel": "stable",
-  "tag": "v9.7.0",
+  "tag": "v9.8.0",
   "published": "2026-12-10",
   "notes": {
-    "nl": "Nieuwe naam AMH (Academy Management Hub). Leeropbrengsten vastleggen, meten en beoordelen. Wizard Nieuw maken. Eigen begrippen per organisatie. Flikkerende lespagina opgelost.",
-    "en": "New name AMH (Academy Management Hub). Define, measure and assess learning outcomes. Create wizard. Your own terms per organisation. Fixed flickering lesson page."
+    "nl": "Challenges en lesmateriaal zelf bewerken: inhoud-editor, bestanden importeren (Word, PowerPoint, PDF, tekst), video, geluid, animaties en bijlagen, grotere media per database aan of uit, Engelse challengeteksten, domeinen overzichtelijk dichtgeklapt",
+    "en": "Edit challenges and lesson material yourself: content editor, file import (Word, PowerPoint, PDF, text), video, audio, animations and attachments, larger media switchable per database, English challenge texts, collapsed domains"
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v9.7.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.7.0/CyberQuizBeheer_v9.7.0_Setup.exe",
-    "sha256": "ce31c09d3cc5e504eb3d5a999f24741c5ea391eb14f88728818e8224b4922e3c"
+    "filename": "CyberQuizBeheer_v9.8.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.8.0/CyberQuizBeheer_v9.8.0_Setup.exe",
+    "sha256": "1a87880b5c0695fe4b03b8183ff6ab64504a58f9c630326049176774add4374b"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.7.0/CyberQuizBeheer_v9.7.0_Setup.exe",
-  "sha256": "ce31c09d3cc5e504eb3d5a999f24741c5ea391eb14f88728818e8224b4922e3c"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.8.0/CyberQuizBeheer_v9.8.0_Setup.exe",
+  "sha256": "1a87880b5c0695fe4b03b8183ff6ab64504a58f9c630326049176774add4374b"
 }
