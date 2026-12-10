@@ -1,19 +1,19 @@
 {
-  "product": "Cyber Quiz Beheer",
-  "version": "9.6.0",
-  "build": "960-20261208",
+  "product": "AMH Beheer",
+  "version": "9.7.0",
+  "build": "970-20261210",
   "channel": "stable",
-  "tag": "v9.6.0",
-  "published": "2026-12-08",
+  "tag": "v9.7.0",
+  "published": "2026-12-10",
   "notes": {
-    "nl": "Basis en Plus voor challenges, testers omzetten, tab Mollie voor online betalen, challenge importeren op de tab Challenges, website tweetalig",
-    "en": "Basic and Plus for challenges, switch testers, Mollie tab for online payment, import challenge on the Challenges tab, bilingual website"
+    "nl": "Nieuwe naam AMH (Academy Management Hub). Leeropbrengsten vastleggen, meten en beoordelen. Wizard Nieuw maken. Eigen begrippen per organisatie. Flikkerende lespagina opgelost.",
+    "en": "New name AMH (Academy Management Hub). Define, measure and assess learning outcomes. Create wizard. Your own terms per organisation. Fixed flickering lesson page."
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v9.6.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.6.0/CyberQuizBeheer_v9.6.0_Setup.exe",
-    "sha256": "8daef0ae1d39148a92aa67bdbbd8b5560e9b292cd40b1712ff888d56dbe704f4"
+    "filename": "CyberQuizBeheer_v9.7.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.7.0/CyberQuizBeheer_v9.7.0_Setup.exe",
+    "sha256": "ce31c09d3cc5e504eb3d5a999f24741c5ea391eb14f88728818e8224b4922e3c"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.6.0/CyberQuizBeheer_v9.6.0_Setup.exe",
-  "sha256": "8daef0ae1d39148a92aa67bdbbd8b5560e9b292cd40b1712ff888d56dbe704f4"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.7.0/CyberQuizBeheer_v9.7.0_Setup.exe",
+  "sha256": "ce31c09d3cc5e504eb3d5a999f24741c5ea391eb14f88728818e8224b4922e3c"
 }
