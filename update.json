@@ -1,19 +1,19 @@
 {
   "product": "AMH Beheer",
-  "version": "9.10.0",
+  "version": "9.10.2",
   "build": "990-20261210",
   "channel": "stable",
-  "tag": "v9.10.0",
+  "tag": "v9.10.2",
   "published": "2026-12-14",
   "notes": {
-    "nl": "Terminals voor trainingen, assessments en challenges: meerdere machines met Linux, Windows en Cisco, editors nano/vi, netwerk, hints, typwerk beoordelen en een machinebibliotheek",
-    "en": "Terminals for trainings, assessments and challenges: multiple Linux, Windows and Cisco machines, nano/vi editors, networking, hints, reviewing typed work and a machine library"
+    "nl": "Terminal-opstelling: foutmelding bij het toevoegen van een machine opgelost (tabellen en kolomhulp)",
+    "en": "Terminal setup: fixed an error when adding a machine (tables and column helper)"
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v9.10.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.10.0/CyberQuizBeheer_v9.10.0_Setup.exe",
-    "sha256": "89331deeeb108ddafa5485533ab8c6e4b5e28234c30ab2fd7304f957b07b5d09"
+    "filename": "CyberQuizBeheer_v9.10.2_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.10.2/CyberQuizBeheer_v9.10.2_Setup.exe",
+    "sha256": "78623071606c2a960b627751d04cff64d96822c2f7862daa6176fabcfe894f3b"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.10.0/CyberQuizBeheer_v9.10.0_Setup.exe",
-  "sha256": "89331deeeb108ddafa5485533ab8c6e4b5e28234c30ab2fd7304f957b07b5d09"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.10.2/CyberQuizBeheer_v9.10.2_Setup.exe",
+  "sha256": "78623071606c2a960b627751d04cff64d96822c2f7862daa6176fabcfe894f3b"
 }
