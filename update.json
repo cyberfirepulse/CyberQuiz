@@ -1,19 +1,19 @@
 {
   "product": "AMH Beheer",
-  "version": "9.9.0",
+  "version": "9.10.0",
   "build": "990-20261210",
   "channel": "stable",
-  "tag": "v9.9.0",
-  "published": "2026-12-10",
+  "tag": "v9.10.0",
+  "published": "2026-12-14",
   "notes": {
-    "nl": "Oefenterminal (Linux) in challenges: standaard systeemmappen, eigen bestanden, commando's en opdrachten zelf instellen",
-    "en": "Practice terminal (Linux) in challenges: standard system folders, your own files, commands and assignments"
+    "nl": "Terminals voor trainingen, assessments en challenges: meerdere machines met Linux, Windows en Cisco, editors nano/vi, netwerk, hints, typwerk beoordelen en een machinebibliotheek",
+    "en": "Terminals for trainings, assessments and challenges: multiple Linux, Windows and Cisco machines, nano/vi editors, networking, hints, reviewing typed work and a machine library"
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v9.9.0_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.9.0/CyberQuizBeheer_v9.9.0_Setup.exe",
-    "sha256": "8feab4459a3a1e136c1041253b315d3bf7b683c235345c704a8dc34137d4bf4e"
+    "filename": "CyberQuizBeheer_v9.10.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.10.0/CyberQuizBeheer_v9.10.0_Setup.exe",
+    "sha256": "89331deeeb108ddafa5485533ab8c6e4b5e28234c30ab2fd7304f957b07b5d09"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.9.0/CyberQuizBeheer_v9.9.0_Setup.exe",
-  "sha256": "8feab4459a3a1e136c1041253b315d3bf7b683c235345c704a8dc34137d4bf4e"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.10.0/CyberQuizBeheer_v9.10.0_Setup.exe",
+  "sha256": "89331deeeb108ddafa5485533ab8c6e4b5e28234c30ab2fd7304f957b07b5d09"
 }
