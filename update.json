@@ -1,19 +1,19 @@
 {
-  "product": "Cyber Quiz Beheer",
-  "version": "9.1.1",
-  "build": "911-20261203",
+  "product": "AMH Beheer",
+  "version": "9.11.1",
+  "build": "9111-20261217",
   "channel": "stable",
-  "tag": "v9.1.1",
-  "published": "2026-12-03",
+  "tag": "v9.11.1",
+  "published": "2026-12-17",
   "notes": {
-    "nl": "Herstelversie: Cursisten-tab opent weer zonder foutmelding (KeyError 'id'); Instructeurs aanwijzen werkt weer bij groepen, lesmodules, code-oefeningen en cursussen; een beheerder kan zijn eigen account niet meer per ongeluk uitzetten of verwijderen; na wisselen van account blijven geen cursisten of rapporten van de vorige gebruiker staan; synchroniseren via het koppelstuk werkt volledig; duidelijke melding bij wachtwoord-reset met een eigen database.",
-    "en": "Fix release: Students tab opens without error (KeyError 'id'); assigning instructors works again for groups, lesson modules, code exercises and courses; an administrator can no longer accidentally disable or delete their own account; after switching accounts no students or reports of the previous user remain visible; synchronising via the connector works fully; clear message for password reset with an own database."
+    "nl": "Bugfix: het thema portaal (bij Groepen) toonde na opslaan soms weer Standaard in plaats van het gekozen thema. Ook: het tabblad Thema's (bij Challenges) liet net geïmporteerde thema's pas zien na een herstart; dat werkt nu meteen.",
+    "en": "Bugfix: the portal theme (under Groups) sometimes reverted to Standard after saving. Also: the Themes tab (under Challenges) only showed freshly imported themes after a restart; that now works immediately."
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v9.1.1_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.1.1/CyberQuizBeheer_v9.1.1_Setup.exe",
-    "sha256": "533ae2f654872367de9004d71875a3ae9d813b49f8e3569335e8f88a9193c34b"
+    "filename": "CyberQuizBeheer_v9.11.1_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.11.1/CyberQuizBeheer_v9.11.1_Setup.exe",
+    "sha256": "a821225f3c13d7ececea238709b3b93716dd703c0c8d513256bd71b0ee5eec1e"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.1.1/CyberQuizBeheer_v9.1.1_Setup.exe",
-  "sha256": "533ae2f654872367de9004d71875a3ae9d813b49f8e3569335e8f88a9193c34b"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.11.1/CyberQuizBeheer_v9.11.1_Setup.exe",
+  "sha256": "a821225f3c13d7ececea238709b3b93716dd703c0c8d513256bd71b0ee5eec1e"
 }
