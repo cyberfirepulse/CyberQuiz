@@ -1,19 +1,19 @@
 {
   "product": "AMH Beheer",
-  "version": "9.10.2",
-  "build": "990-20261210",
+  "version": "9.11.0",
+  "build": "9110-20261216",
   "channel": "stable",
-  "tag": "v9.10.2",
-  "published": "2026-12-14",
+  "tag": "v9.11.0",
+  "published": "2026-12-16",
   "notes": {
-    "nl": "Terminal-opstelling: foutmelding bij het toevoegen van een machine opgelost (tabellen en kolomhulp)",
-    "en": "Terminal setup: fixed an error when adding a machine (tables and column helper)"
+    "nl": "Portaalthema's: het hele challengeportaal kan nu van stijl wisselen per groep (camouflage, cyber, kantoor, fabriek, of eigen kleuren), in te stellen in het nieuwe tabblad Thema's en te importeren via een quizpakket, zonder nieuwe versie van het programma. Resultaten-overzicht toont nu ook het maximaal haalbare puntenaantal per groep.",
+    "en": "Portal themes: the whole challenge portal can now switch style per group (camouflage, cyber, office, factory, or your own colours), set in the new Themes tab and importable via a quiz pack, without a new version of the program. The results overview now also shows the maximum points achievable per group."
   },
   "installer": {
-    "filename": "CyberQuizBeheer_v9.10.2_Setup.exe",
-    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.10.2/CyberQuizBeheer_v9.10.2_Setup.exe",
-    "sha256": "78623071606c2a960b627751d04cff64d96822c2f7862daa6176fabcfe894f3b"
+    "filename": "CyberQuizBeheer_v9.11.0_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.11.0/CyberQuizBeheer_v9.11.0_Setup.exe",
+    "sha256": "f80fe2c0819272671c3d0dc9a1a6f8530c7e8bdedfe19ae0f2a98d6ae2d6374f"
   },
-  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.10.2/CyberQuizBeheer_v9.10.2_Setup.exe",
-  "sha256": "78623071606c2a960b627751d04cff64d96822c2f7862daa6176fabcfe894f3b"
+  "download_url": "https://github.com/cyberfirepulse/CyberQuiz/releases/download/v9.11.0/CyberQuizBeheer_v9.11.0_Setup.exe",
+  "sha256": "f80fe2c0819272671c3d0dc9a1a6f8530c7e8bdedfe19ae0f2a98d6ae2d6374f"
 }
